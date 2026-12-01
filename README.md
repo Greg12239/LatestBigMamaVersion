@@ -1,5 +1,7 @@
 # Big Mama Burgers n' Fries
 
+> **Provisioning incomplete — 2026-12-01.** This repository currently contains documentation and a source manifest only. The website source and assets have NOT been imported. The isolated 234-file local snapshot passed production build, TypeScript and ESLint before the PC execution environment became unavailable. GitHub CLI authentication was invalid and its interactive login could not connect. The available GitHub connector cannot retrieve the contents of 43 larger binary assets from the existing repository. Resume from the saved manifest after reconnecting the PC; do not treat this repository as a deployable website or overwrite it blindly. No Pages deployment or domain configuration was activated.
+
 Private source snapshot of the latest locally saved BigMama-Standalone website. Planned future destination: https://www.bigmama.gr/. No hosting, Pages, DNS or domain activation is included.
 
 ## Architecture
