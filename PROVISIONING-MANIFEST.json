@@ -1,0 +1,1449 @@
+{
+  "status": "incomplete-source-not-uploaded",
+  "snapshotDate": "2026-12-01",
+  "sourceArchitecture": "Next.js static export with legacy HTML/CSS/JavaScript",
+  "originalLocalHead": "c7c025f5695c35a75df526b82f19f1b0416cdeb1",
+  "existingRemoteHead": "2a1a06ba395c4caeacc5d6769e17a2f8a7a05349",
+  "sourceFiles": [
+    {
+      "path": ".approved-baseline/README.md",
+      "sha256": "E2569FE2EF11F4E94F72D52FC6A4CC3C4BDAC4AEE700E290D6CD78AD3FD3DF88",
+      "gitBlob": "53b319f9a6b4676d749c2ca6b1912de53cfe6c88",
+      "bytes": 795
+    },
+    {
+      "path": ".approved-baseline/app.js",
+      "sha256": "2440ACE893B7A00FB3F2A59999B6954E04FD239BECF2CE0773282CE0B29B8D7B",
+      "gitBlob": "3745d826959be1ee857551a6bb548d369e152682",
+      "bytes": 8878
+    },
+    {
+      "path": ".approved-baseline/baseline-manifest.json",
+      "sha256": "DAAE512821F5A74E013EBE80691271068CA2B2B0CFC798964D020902CBACEABF",
+      "gitBlob": "436ff5c0eb605dc2d5387738ecd33c7f7cc919db",
+      "bytes": 702
+    },
+    {
+      "path": ".approved-baseline/index.html",
+      "sha256": "C063A229D0E04A4E8D862340B176B539B5EA5DBC702EDAE0D89852762471E47A",
+      "gitBlob": "43f7dda223898ffec9cbb36dec8243d0a705a2c2",
+      "bytes": 34218
+    },
+    {
+      "path": ".approved-baseline/styles.css",
+      "sha256": "42E1D6427CC7BC753ABAD4CACA982146D43CD71C0D24662381738745B7778A43",
+      "gitBlob": "30675494c23278a8f4f6a28d1a9324aef66592a7",
+      "bytes": 103738
+    },
+    {
+      "path": ".codex-skills/README.md",
+      "sha256": "CDDE718AFA0414793CA90EB9EC55CA545D31134E9C54D1C0C9CC7D1B7C3B4ABF",
+      "gitBlob": "2ba6869d3dcd88a95e4747d27a288b0179c3d41f",
+      "bytes": 444
+    },
+    {
+      "path": ".codex-skills/mobile-conversion-controlled/SKILL.md",
+      "sha256": "325F455B3D0CF4729134D5275340E7EDD17DFBD3CAEF0688DE951CC656EB4F91",
+      "gitBlob": "649b493defb489c9cab418fee6382720f36d712b",
+      "bytes": 530
+    },
+    {
+      "path": ".codex-skills/modern-web-design-controlled/SKILL.md",
+      "sha256": "AC86FF429952C1902509ED97D80DCD7F89CCB0AE9175B24CF168182CAE13BDBD",
+      "gitBlob": "78888a85e30b32d3af4ab85f731e7a7c45536407",
+      "bytes": 641
+    },
+    {
+      "path": ".codex-skills/motion-controlled/SKILL.md",
+      "sha256": "C06EDF7E4554CCE7EFA9E7985F9B02A310D7A2E497FF65E3D47D548CCBEAF6BB",
+      "gitBlob": "3e8c8790bd2ab6830c1517d1c4393b467f269d45",
+      "bytes": 657
+    },
+    {
+      "path": ".codex-skills/safe-restore/SKILL.md",
+      "sha256": "5E2F12E85375F43567D5DC657041CC19F94AD0F789EC64034C46E205B97A1AD0",
+      "gitBlob": "aa0f9ed2525fe2d328a6a51fbe0c53dca10ee791",
+      "bytes": 755
+    },
+    {
+      "path": ".codex-skills/seo-controlled/SKILL.md",
+      "sha256": "F1292F15B5A2468843A9F2E07357081BFDB604DC7E56174706466E779B03C1A1",
+      "gitBlob": "76f0f1d32422be70277743217b2fdcb652541125",
+      "bytes": 645
+    },
+    {
+      "path": ".codex-skills/strict-change-control/SKILL.md",
+      "sha256": "9623B0EBA62EE49317AF5540506B27B4B269B480600D824011CB32EA0D8781A2",
+      "gitBlob": "48ed1a31e24652925ed9427ad9d6ca0c16b47c07",
+      "bytes": 839
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "61E8DD2EE5915587ADD3C1AE172DCB5CFFC8991B6A05CA140E9D02021882C853",
+      "gitBlob": "dc12fc7fec10cdeeb55500fe6578e70266190499",
+      "bytes": 568
+    },
+    {
+      "path": ".nojekyll",
+      "sha256": "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+      "gitBlob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "bytes": 1
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "239B397F47CEA64F378A8CFB61F8A5144A9285D0EAA69687EFB03370908D0003",
+      "gitBlob": "6b78849fb9bc7ba3168d8c665a1281be2a2dbbd6",
+      "bytes": 5190
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "2D5BEBC9FF1B79705096146C6EE0E0FBE6BEE28EF50C0E628C7B4AE4AAB69210",
+      "gitBlob": "70a1b93cdb74d546bbad47c84f211bf671de70b6",
+      "bytes": 2260
+    },
+    {
+      "path": "README.md",
+      "sha256": "B8FC54076E1D1E81E0EC0D5CB3DADC377AD9FE6E5E262D9BB4FCE931ACCB533F",
+      "gitBlob": "68a8a43cbdc48c1e0a1af607539abf747622510c",
+      "bytes": 1092
+    },
+    {
+      "path": "app.js",
+      "sha256": "4CC69175D6D30C0AE0797B328B38964BEE511A5281813B7201C26F4B19E189CD",
+      "gitBlob": "5b53b7099ec057f74d7e2ce48cbfe405ec2a9234",
+      "bytes": 107336
+    },
+    {
+      "path": "codex-prompts/00_START_HERE_STRICT_MODE.md",
+      "sha256": "131568111EC2BE836CC373D18178A94F9D8927C8ACD35903D0BA84A85A35DC72",
+      "gitBlob": "3a9b85fb043bba6f71b420ee3e41a42745e5e847",
+      "bytes": 426
+    },
+    {
+      "path": "codex-prompts/01_SAFE_TASK_TEMPLATE.md",
+      "sha256": "063B1F3C4DE48EAF160B015E9E06DED78E0AF257D247FB989CE56049DF42955F",
+      "gitBlob": "e73f8f0faf24f00f19f8fd0819c010b39d6cde1c",
+      "bytes": 408
+    },
+    {
+      "path": "codex-prompts/02_RESTORE_APPROVED_BASELINE.md",
+      "sha256": "1492DF356358F1BA2DB6403288974961F2A0EC75EC214249FF4B0A27FA39EF75",
+      "gitBlob": "c9e10f5804202e2acb1bd395b5c34c5bda371c96",
+      "bytes": 515
+    },
+    {
+      "path": "codex-prompts/03_MENU_RESTORE_ONLY.md",
+      "sha256": "4C91DE4D570F3B1F90756A16E4F83CDD514CA2514C87DAB190F8D0FE4F128B20",
+      "gitBlob": "564073f2394a2f3f3f2ab77795f72d441b507a38",
+      "bytes": 626
+    },
+    {
+      "path": "codex-prompts/04_MOTION_CONTROLLED_TASK.md",
+      "sha256": "8F572C27CE7AD20B3FFC5F06F326D59903563703A8899FDA75FD36D32E66F662",
+      "gitBlob": "9f75f8cb762b3bcbd3f2df41c229b8cfaae8d9be",
+      "bytes": 377
+    },
+    {
+      "path": "codex-prompts/05_SEO_CONTROLLED_TASK.md",
+      "sha256": "684ECE36C62D271FC7596C5EE010267C21AA3D6B842C02CB7EA8BDABDAF69929",
+      "gitBlob": "d1edae9dd5ca123386a3bbb402c0eed82461df49",
+      "bytes": 353
+    },
+    {
+      "path": "codex_control_manifest.json",
+      "sha256": "3FFCE008DE4020A00E3736A3DC75AF8FEA466A1587EA2FCAFC507A2D9BE827E3",
+      "gitBlob": "1ccbb1f6dddb071a67bdc95bdc412a65e7a8d590",
+      "bytes": 906
+    },
+    {
+      "path": "cookie-policy/index.html",
+      "sha256": "6308B649B407178D6FA735B34CC021842AB63F487DC7059DB130135F54090D7F",
+      "gitBlob": "962fb475bdb4cc6ce1ca588338c2654e8b2c8956",
+      "bytes": 2199
+    },
+    {
+      "path": "docs/CODEBASE_MAP.md",
+      "sha256": "925B1FC6B8A9C477488AE260AAF9674D6307CD76276A2532DA6E4D68E59DF7A7",
+      "gitBlob": "7531491b7138298eb523d44c4bdbfdb5b126262e",
+      "bytes": 2264
+    },
+    {
+      "path": "docs/CODEX-WORKFLOW.md",
+      "sha256": "DD5C1A86E3F39CDA7F421CFD7ECC432F3BB2F55DEF2EAAFCD73B1B985F99BB60",
+      "gitBlob": "982f13f6a5dacb9c9f3a1008b66d894348cddf4e",
+      "bytes": 841
+    },
+    {
+      "path": "docs/STRICT-CODEX-RULES.md",
+      "sha256": "80AD56EA469A471840D9B782F38CC19BD841C504BE0C970387CA5651A95DECFA",
+      "gitBlob": "f628b72af2359e554fd785d70cc66423f6d59717",
+      "bytes": 345
+    },
+    {
+      "path": "docs/TOKEN_BENCHMARK.md",
+      "sha256": "D754C4BAAD60334B912378D4A658C083CDC902DA3F26AA88408559A2AAB0BD9F",
+      "gitBlob": "e484a16eabff96c90757ad20c89d3d1b75d7b5d5",
+      "bytes": 3977
+    },
+    {
+      "path": "docs/seo/AEO-GEO-CONTENT-STANDARD.md",
+      "sha256": "9294B9CB888D25BE3A3F2A37D3642E00142B96E9F9DECFC3EB4512BD3F82C599",
+      "gitBlob": "8106d71819e0e77da8549c5c4e039e657586f7c3",
+      "bytes": 683
+    },
+    {
+      "path": "docs/seo/COMPETITOR-INTELLIGENCE-PLAN.md",
+      "sha256": "702B374FCD6B1C35391F80636864E9EFB5BD84209EF3C5BF79782900D6CC6877",
+      "gitBlob": "363e876b6ef809d8899397626baa65bbb22ac0a8",
+      "bytes": 2121
+    },
+    {
+      "path": "docs/seo/CONTENT-AUTHORITY-PLAN.md",
+      "sha256": "7E6E4F6235239B492F9D864B1E77A190606C462A856EB427980FB417E63BC6E2",
+      "gitBlob": "4b5c1eafa2d39920f3e6910bdb37de9e98f9beba",
+      "bytes": 1670
+    },
+    {
+      "path": "docs/seo/DEPLOYMENT-AND-INDEXING-RUNBOOK.md",
+      "sha256": "84909B2B7E8B969A9257729C40E5D1247F51361FCC6EA11D878F8158BB9306DA",
+      "gitBlob": "bbf07cb303b46f2d184d5351c67b2947c2da5528",
+      "bytes": 1045
+    },
+    {
+      "path": "docs/seo/FUTURE-INTEGRATION-PLAN.md",
+      "sha256": "48F04C82D9E239C2487102AC6E74A2EC833755CB0378AF065CA54F0AC1731D9C",
+      "gitBlob": "9e56eaeaaf30dd9395be358c190bcace47bdc0bc",
+      "bytes": 1308
+    },
+    {
+      "path": "docs/seo/GOOGLE-BUSINESS-PROFILE-PLAYBOOK.md",
+      "sha256": "59168785F05EA092BC78614E7A3376670E74EE3A3CBE51C4822F72F1ABA50014",
+      "gitBlob": "3e4c03fc0d3ccb7f686baea90669f2666142818e",
+      "bytes": 1682
+    },
+    {
+      "path": "docs/seo/LOCAL-SEARCH-OPERATIONS.md",
+      "sha256": "733502B06FDBF6264C19E32E120180826B7E5B3EE9FC42FF834AD2105D772998",
+      "gitBlob": "7bb696cb582190bd0d3dea384b0b4b6a73ec5192",
+      "bytes": 809
+    },
+    {
+      "path": "docs/seo/MULTI-ENGINE-SEARCH-STRATEGY.md",
+      "sha256": "668E29BD3F6925D5DB38F7C865662446BC875A49DB1D5C943EA9556B7BEB7E62",
+      "gitBlob": "c17b85279b4ba2a32d9e38aeb6f24e0266fb1677",
+      "bytes": 985
+    },
+    {
+      "path": "docs/seo/PRODUCTION-DECISION-FORM.md",
+      "sha256": "F4A02AC084256CFB493ADCAE205D9337F7704158E4133F4FEF143E37C49E5516",
+      "gitBlob": "ae0f2a2c4b1e7473d3b8b4d9f9f102551a1ab27f",
+      "bytes": 8985
+    },
+    {
+      "path": "docs/seo/REVIEW-GROWTH-OPERATIONS.md",
+      "sha256": "754C3AD29D4B2BF89D6DB1A0BFB44257800D64FB12FE28419985BA5E8AB2C5F2",
+      "gitBlob": "f8a9e7b6d131f184fd780515dd7b82bb36fc2b4c",
+      "bytes": 1729
+    },
+    {
+      "path": "docs/seo/SEARCH-DATA-ROLLBACK-PLAN.md",
+      "sha256": "434F77FA6A7B8760B8F213F0957AE22E5258064C00B3A1925D6810F94453063B",
+      "gitBlob": "79c18c8b29fc2f5a00253aeaf60c4eaba3a2b8b3",
+      "bytes": 697
+    },
+    {
+      "path": "docs/seo/SEARCH-MEASUREMENT-OPERATIONS.md",
+      "sha256": "B36866B57A22BB304AC498225B76CB4A5649AD7A45DD4F24ABE6C9245A62BAEA",
+      "gitBlob": "720b72e2a6b88a04c4ac4fac87f79152819db142",
+      "bytes": 582
+    },
+    {
+      "path": "docs/seo/SEARCH-MEASUREMENT-PLAN.md",
+      "sha256": "45B3E7BF712E8DF17F3B1B7AAA6FA9FB3380FD75A28946814B736BA45ABF04AC",
+      "gitBlob": "e81a273296af5bb09045e0f3c39a59e8c95c0827",
+      "bytes": 1364
+    },
+    {
+      "path": "docs/seo/SEO-AEO-DATA-CONTRACT.md",
+      "sha256": "53843106F95CE7EAECDBB83AAD4CD9126545D027EE6B2F50E2A13D9532CC474C",
+      "gitBlob": "a7e882db7a5c1456bb4ecf805acdb79d193b0ee1",
+      "bytes": 2178
+    },
+    {
+      "path": "docs/seo/WEBSITE-ISOLATION-POLICY.md",
+      "sha256": "787C89B4A2B173BEB21BA87A336A0E9B00D7A33C6266630C90D04CC8C1599D9B",
+      "gitBlob": "5bf475b5e614ac3fb6ed9ee2c2370a844b120323",
+      "bytes": 742
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "9D89A38FF4586FB849EAE488D77C70BD69DA54A98009641F8C7A29062778525F",
+      "gitBlob": "f0e799f507cd92c3f478a19c1eb4cb645d816131",
+      "bytes": 579
+    },
+    {
+      "path": "index.html",
+      "sha256": "44CB828D8A85FDD2597D969D6B340AAF20D47FAF3EAD46B45D39EB21C00DE346",
+      "gitBlob": "d4d2ed1acf23b85e721ebffe1136fd161f3b4543",
+      "bytes": 104087
+    },
+    {
+      "path": "legal.css",
+      "sha256": "A17AA890891EFB3BC2F62F7C295BF24E9FECA145E18ED6C95B4A9B47D0384010",
+      "gitBlob": "5c1acd067ba898054387da38eed7717a4196aa32",
+      "bytes": 1257
+    },
+    {
+      "path": "next.config.mjs",
+      "sha256": "55CFB8A0B20882058ABBDBD602A600AAF46F620E0EA5ECC9ECC7F44D2A71A738",
+      "gitBlob": "33b26ccdbc5a1d332a3dec88399d76d0723d79f5",
+      "bytes": 359
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "0A1805540CAA66C54480AF579BA96F3DAB7FD8D0A16EDFAAC11A40091BEA4764",
+      "gitBlob": "9c9baa6326294ad347e360cec84262aa9a4f9cc0",
+      "bytes": 224803
+    },
+    {
+      "path": "package.json",
+      "sha256": "8A24096221994B792C9DC4D132CF26C835BA679ACC2C6E7F3EED24C93FF81117",
+      "gitBlob": "ec49fba45e847a3be0fa098e7f0fa63af6b0c58d",
+      "bytes": 607
+    },
+    {
+      "path": "privacy-policy/index.html",
+      "sha256": "557F58AD299B410A1E8B8C44E832F86D67B241EA040CF49FC381F7E678D9AACC",
+      "gitBlob": "6877801f9efe71a5b063ed664929859aa758d561",
+      "bytes": 2163
+    },
+    {
+      "path": "public/.nojekyll",
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "public/assets/MENU-nav-transparent.png",
+      "sha256": "39E0C566359B6B2612AF70B9546C2FC2AD61175B63E74DD0923DF7ED6AF98C5F",
+      "gitBlob": "0b7720c83edca16a6f4d33ad19ef89ccffe926a0",
+      "bytes": 14439
+    },
+    {
+      "path": "public/assets/MENU.png",
+      "sha256": "5B94A84193B37E945407B911C35E679354685304D86C09643680E4508BC0EAF3",
+      "gitBlob": "ebeb25b1df0bad81f72cb881afd6ee87ba56275d",
+      "bytes": 1368456
+    },
+    {
+      "path": "public/assets/big-mama-logo-cropped-white.png",
+      "sha256": "7B5A8A1B6EBD5FEAD9DCC6E53F44A21A4C78DE9BAA2B3A47B3BF8B3A977D516D",
+      "gitBlob": "b8f4887bed88ae2b572fe43b3020d6bd70fc2c9d",
+      "bytes": 657376
+    },
+    {
+      "path": "public/assets/big-mama-logo-source.png",
+      "sha256": "E9A77A695B2EDA47E646FEEE38B49DB319BB83FD9CC985D8E2E1B35EA567925D",
+      "gitBlob": "987954fb1c29540691c46ff0b3c034b2e358ca8f",
+      "bytes": 921398
+    },
+    {
+      "path": "public/assets/big-mama-logo.png",
+      "sha256": "659FC87E3D2364EE47244A538E793525C1B1795EA8F827DA7C05D74FC0813DAA",
+      "gitBlob": "384a6e9614bae298b2d33ac36862c2add93e30cb",
+      "bytes": 736687
+    },
+    {
+      "path": "public/assets/big-mama-reviews-hero-seamless.png",
+      "sha256": "1B87F4E52EE0DF431AFF685985E03668905EB7B3C06ED525B53ECDD3172677E2",
+      "gitBlob": "6d20bf2b4836ed15414333c5f3362f787ffdca2c",
+      "bytes": 1623359
+    },
+    {
+      "path": "public/assets/campaign/originals/street-burger-closeup.png",
+      "sha256": "F631CAE90AA8C38966228463EFF51D583CD30889A4EADB95ED7213B4EEA087B8",
+      "gitBlob": "434265ca58d664f6ee7b1c75669c21f4907d6722",
+      "bytes": 2806940
+    },
+    {
+      "path": "public/assets/campaign/originals/street-crew-bags.png",
+      "sha256": "BC176C41EF1B53D6A34DB0EA4E3C9E2D605CA8A6D1268C277C3D053C65273946",
+      "gitBlob": "2f479e24b5541d13f04fc57ed7e37cb86cfdd338",
+      "bytes": 3192503
+    },
+    {
+      "path": "public/assets/campaign/street-burger-closeup.jpg",
+      "sha256": "1F4DF9B6EDA9AA94A3788169A51CB2E7614CB57BE7E5E6BBE4DFF518A7818F4E",
+      "gitBlob": "9f10ac513b1d728eb1d564f096bf8d5b6edeadd6",
+      "bytes": 401118
+    },
+    {
+      "path": "public/assets/campaign/street-crew-bags - Copy.jpg",
+      "sha256": "7715DA73A90C90A1E51E47A6506C0CCF6A89A8D2DC30BF71BA21FB5120A57508",
+      "gitBlob": "e14850e1105aa04a940e757b162cebb4fda8dd5f",
+      "bytes": 515769
+    },
+    {
+      "path": "public/assets/campaign/street-crew-bags.jpg",
+      "sha256": "7715DA73A90C90A1E51E47A6506C0CCF6A89A8D2DC30BF71BA21FB5120A57508",
+      "gitBlob": "e14850e1105aa04a940e757b162cebb4fda8dd5f",
+      "bytes": 515769
+    },
+    {
+      "path": "public/assets/campaign/street-tattoo-burger.png",
+      "sha256": "4EBB9A33C197E09749EF93D4DA29492B832EB7DBDCCA19117A9D9E3173DDDEE9",
+      "gitBlob": "6d179684c15301f1e81a502ecb541cb6bc62d1a8",
+      "bytes": 2544232
+    },
+    {
+      "path": "public/assets/contact/big-mama-map-pin.png",
+      "sha256": "FEA0D0EDC50F0C50FA91D82B57D299E84144528C517DBCBD15FA0A0CA9292B1B",
+      "gitBlob": "896dc1bc372a3b1067c70eddd8b1433cbd7bcdd9",
+      "bytes": 1232728
+    },
+    {
+      "path": "public/assets/contact/big-mama-neon-logo-transparent.png",
+      "sha256": "D5288087BCF7B18ECA428044B98ED00C5EB00D4ECE7BEC12227D7A042A99E8C3",
+      "gitBlob": "b21c970f704844c9dbc92e2500f68acd2f20d375",
+      "bytes": 1402491
+    },
+    {
+      "path": "public/assets/contact/big-mama-neon-logo.png",
+      "sha256": "3960C8D900BE71DC894476DD84A9EA8BBD5CB3FC59AA222F3D7CEB4FAC59D42C",
+      "gitBlob": "3716a5d5a9795af24c49cee41abbb7c2b83cec84",
+      "bytes": 1625639
+    },
+    {
+      "path": "public/assets/contact/gmail-envelope.png",
+      "sha256": "BD403B20E8CB4471193D18A0DB52C16D6EAA8D7EA8413A2ED41DC76448D0624E",
+      "gitBlob": "ef3dfa237f3992d262bdc43392452d9801c76c6d",
+      "bytes": 536167
+    },
+    {
+      "path": "public/assets/contact/google-maps-pin.png",
+      "sha256": "57D2C0A129FB984307E2BFE457D3F8B378E37642ED5B315E53F9FFF5071FE9F5",
+      "gitBlob": "0f0a878db4d98ce8faf8ec10d0dd9e977fb3bbee",
+      "bytes": 399124
+    },
+    {
+      "path": "public/assets/efood-button-official-red.png",
+      "sha256": "E649919AF2366B66102453F51948589D71747B78768029202537150562643FA4",
+      "gitBlob": "04b4b594684243107c8ed659a8d25a8cc600f714",
+      "bytes": 8935
+    },
+    {
+      "path": "public/assets/efood-button.png",
+      "sha256": "E268D405B6E0D85CF482A27E573D8C7ECBB1F8076541D75EE5AF3319786CD7B4",
+      "gitBlob": "b5107ff4062353d96eee8470b783e20ebc081066",
+      "bytes": 6322
+    },
+    {
+      "path": "public/assets/exploded-burger-cutout.png",
+      "sha256": "6A5665A1811547F0ED7571E50D36F7BDD14C38C9D3060877A24B10EE7AC089C1",
+      "gitBlob": "c5ac63b3cf9d1fec8e52a4f57880014b0c86fca2",
+      "bytes": 1706031
+    },
+    {
+      "path": "public/assets/exploded-burger.png",
+      "sha256": "D131DD50B262DA58797C588C4E17DC8A2BB24BF33BEE437F6AB1D301CE6B8779",
+      "gitBlob": "8b9470f5d6ac17d1e9d2888a7872cb26300cd6d0",
+      "bytes": 2334360
+    },
+    {
+      "path": "public/assets/fries-3d-cutout.png",
+      "sha256": "503C291F080DFC3AD8910742E41EFE537B2D4D6EECAC86CEFA7543A8D88BAEBE",
+      "gitBlob": "592af31c6803671e60ca245046bdd5dbf89ca65b",
+      "bytes": 2167769
+    },
+    {
+      "path": "public/assets/logo/big-mama-logo-transparent.png",
+      "sha256": "A5A67FF912616E24453E9A2043DAE8B46776095D5AB15E2F4388290D8A61959A",
+      "gitBlob": "9e92cf4ecdaf7141d70c2d97f20a3c08ba45a798",
+      "bytes": 383140
+    },
+    {
+      "path": "public/assets/menu/APPETIZER 1.png",
+      "sha256": "63F3492BDB9522BEB80517873F87E3A6BCC8D9EDF813314FF0CCEFC9C8BDB901",
+      "gitBlob": "c86a021a4616e16d0f6a1c434439254f02155f08",
+      "bytes": 1714893
+    },
+    {
+      "path": "public/assets/menu/Big mayo sauce.png",
+      "sha256": "E2A4BC96A917CB154B2C01F377935BC10D24B2169E601E2AE5384C12EF0BB0D6",
+      "gitBlob": "b670078fbe4e0247baefaefbae481fe3333e6306",
+      "bytes": 1536474
+    },
+    {
+      "path": "public/assets/menu/CRISPY MAM.png",
+      "sha256": "473053D34F5AB1E4B71C5C4D9E17BCBB2804E49448F6ECADBB11A32DA4B4767A",
+      "gitBlob": "ff6395d1fb58e26296d35605802715188a6fd648",
+      "bytes": 1577346
+    },
+    {
+      "path": "public/assets/menu/Dragon sauce.png",
+      "sha256": "EFE7CFFF42BE30705828A5BEE4B2B5D92C71D8605C9E433C4D59F9E91181ECAF",
+      "gitBlob": "2fd8879650a5da1d700023fc7200badae4a3a314",
+      "bytes": 1752843
+    },
+    {
+      "path": "public/assets/menu/KIDS MEAL.png",
+      "sha256": "86B53C0D1618C2149A64C86AFA2C8F35DC25DC0A5F6D6D121A566AB38A7087FE",
+      "gitBlob": "a2adae09e38094d1f6fb3d9b34b86a2477b72dfa",
+      "bytes": 2791235
+    },
+    {
+      "path": "public/assets/menu/Mama in Paris.png",
+      "sha256": "A478B5834479C8D579A80C652011EBE0F5EF688D756A6EC0381CB71D58ECD42A",
+      "gitBlob": "ee552cd5b8cf9af64377b429fb782c3db9e03a26",
+      "bytes": 1376337
+    },
+    {
+      "path": "public/assets/menu/RED DRAGON SAUCE.png",
+      "sha256": "C0D145E575F0D769CA56CA15A8902FF0CC3E8C64E514957AF4E39B6E3DC37716",
+      "gitBlob": "4aeb634984420811116d484adb2a9a4671eefa42",
+      "bytes": 1642906
+    },
+    {
+      "path": "public/assets/menu/Soft drink.png",
+      "sha256": "85DAABDE2FBDCEE8DCB14CB64A6AF3CE6F139BFF92E5F09ED2C0279E3A7D6158",
+      "gitBlob": "fc023b0b0e358a417cb5447338817033430703b7",
+      "bytes": 68510
+    },
+    {
+      "path": "public/assets/menu/Truffle mayo sauce.png",
+      "sha256": "094F8EDBFFF0D488574275FA8DB1009639ECABE0DCA68FC67F43F0F9D9239AE7",
+      "gitBlob": "73f8ea7d843e48271a477e0dedcbd45571e35a82",
+      "bytes": 1467622
+    },
+    {
+      "path": "public/assets/menu/bacon-lovers-double.png",
+      "sha256": "CE6202C50BA217D47FE60F04F2A186FBCF886F0B77AD054AF66F1C2C476EDF19",
+      "gitBlob": "c575795e7171c691f72bfa9bd26f486449a1f2f2",
+      "bytes": 1755335
+    },
+    {
+      "path": "public/assets/menu/beef-burgers-title.png",
+      "sha256": "C3EF1DF87CB1F42B79F4007E6E92057747900AF0E2E1CEB02534A4BD9E2DB99D",
+      "gitBlob": "892a70a0d1780d7bbcc5bc8f71df48cff9bbc25b",
+      "bytes": 654233
+    },
+    {
+      "path": "public/assets/menu/beer/mamos.webp",
+      "sha256": "FBBD2E96E8F83503BA74730CA53277725D05572E9BF8960866FFF77CF191DFD4",
+      "gitBlob": "9462661d8593f9ea33817da7d3819b01ef911eee",
+      "bytes": 185928
+    },
+    {
+      "path": "public/assets/menu/beer/stella.webp",
+      "sha256": "0ACA48D295A711B9E4D93CA1114BB0B8DA282027008C6D08B7D720D2EBCF6AE2",
+      "gitBlob": "cfb5fac6252bd28ced55e654753945321adc7077",
+      "bytes": 161566
+    },
+    {
+      "path": "public/assets/menu/big-mama-fries.jpg",
+      "sha256": "E136AA9C96B121EB1B999FE386356F46DF822C743CC004F1C82F08CF1DDA2BBC",
+      "gitBlob": "6450611c7b3aff2cfb7b5d251415ac183e7c4b1c",
+      "bytes": 124088
+    },
+    {
+      "path": "public/assets/menu/big-tokyo.png",
+      "sha256": "67FF362CC944649E0E5730E445A9EF2085A2278C309310DFD89CCB93F938D340",
+      "gitBlob": "c74ddb0aea98e35c43ebea1d7e59b2cd7b448843",
+      "bytes": 1986137
+    },
+    {
+      "path": "public/assets/menu/chicken-burgers-title-transparent.png",
+      "sha256": "7ED420BB357C4BDFEF907484FF1A524E59FE4571CA8704BFB45E6332DE084C51",
+      "gitBlob": "9b7fdda1f324c86d3b97b18ff5347078db5e67b5",
+      "bytes": 731069
+    },
+    {
+      "path": "public/assets/menu/chicken-burgers-title.png",
+      "sha256": "BA810A262E660058E8B7A8DFB626DE4D87B9506810AD4A1F1A3489B225678B89",
+      "gitBlob": "ffba14179faf2e77c9d078201c18a4166f852a40",
+      "bytes": 880611
+    },
+    {
+      "path": "public/assets/menu/classic cheese burger.png",
+      "sha256": "6E6D2C580D5F32BDEDA1309D69237B6E686F0B783185E4E7EF34CDF4077F6BC1",
+      "gitBlob": "64aa2814a3b10ddb0801de2730ba430df728b5ba",
+      "bytes": 1430055
+    },
+    {
+      "path": "public/assets/menu/coca-cola/coca-cola-light.png",
+      "sha256": "D0AEF820DDA21B7442A103CEB980F4345AA9FE557D67228D0199D83FFC1F5359",
+      "gitBlob": "7c9ccfc2602156574f0678e68b8373d2fb34a96b",
+      "bytes": 2558809
+    },
+    {
+      "path": "public/assets/menu/coca-cola/coca-cola-original.png",
+      "sha256": "54D20B17C75E03DD915BAC28070AD5B81E14B72D3FB12A745EA5BE2A72A6B40C",
+      "gitBlob": "2de3d3e30a95f05e583d04f30b95405f7b892b32",
+      "bytes": 2468952
+    },
+    {
+      "path": "public/assets/menu/coca-cola/coca-cola-zero-caffeine.png",
+      "sha256": "C8A4798F781655D26EB32AB31FB86775B44D1FE79922575A7C73EB7ADB42ED18",
+      "gitBlob": "d6dd4ffc7ce754c344a870bedface8c408bf209f",
+      "bytes": 2443575
+    },
+    {
+      "path": "public/assets/menu/coca-cola/coca-cola-zero-sugar.png",
+      "sha256": "BA888A5B031F5B5EA92BC7F707A06BBD52EF7E572569B0F18F00AEF306290451",
+      "gitBlob": "f90c58d23068306749c533012bec8ad9a18d25c3",
+      "bytes": 1775141
+    },
+    {
+      "path": "public/assets/menu/crispy-chicken-strips-1448x1086.png",
+      "sha256": "3A5BADF18C7B91E27286D6F01CA669FAAE1185623DA00F40C31D6B044F477134",
+      "gitBlob": "49a198e015cceaba1dbc4435b962e21c66e5a4c9",
+      "bytes": 1550256
+    },
+    {
+      "path": "public/assets/menu/dragon-sauce-1600x1200.png",
+      "sha256": "0E734668D324CFE1A4BDB20FCB0F28E63BA63BB6EA9BEFF4B4C700E25D4CD000",
+      "gitBlob": "adf23fb92b8117873c79a3540a9b40ac348bd046",
+      "bytes": 1979092
+    },
+    {
+      "path": "public/assets/menu/fanta/fanta-blue-orange.png",
+      "sha256": "75A5EEE5C123B48E9163B39FDDF61D2CD456D07481B8C7715D8866B9A0C38CA1",
+      "gitBlob": "7778a0bb9d569e55da28cf872d0e863fae960f38",
+      "bytes": 2377733
+    },
+    {
+      "path": "public/assets/menu/fanta/fanta-lemon.png",
+      "sha256": "F1329A5A0389BC9D259ED93EC7A9CE181B24B3B849BED223BEE6B642237F682F",
+      "gitBlob": "f22ff9f74514884659d16f947605f017dffb0a89",
+      "bytes": 2410046
+    },
+    {
+      "path": "public/assets/menu/fanta/fanta-orange.png",
+      "sha256": "9F48C9F831E4FB6596F4F0719F66A873E1801D4A37413A17D1DE628467D3D024",
+      "gitBlob": "732977596733192561121dec0b263603e2ec8794",
+      "bytes": 2136239
+    },
+    {
+      "path": "public/assets/menu/fanta/fanta-zero-sugar.png",
+      "sha256": "530D559BE4B6916036287AD56E9B985AA43F21D388D62BF524947A986D67BF2B",
+      "gitBlob": "0ce6c4b068a92f4918d6fbc69aa631aff60b9f87",
+      "bytes": 1794758
+    },
+    {
+      "path": "public/assets/menu/lava-mam-chicken.png",
+      "sha256": "B9725B4B9B39584E6EE112BAC5F37777E5F20F5A2B15657A299961F4EC58E69A",
+      "gitBlob": "ede60fe5138099910164f4dd6bb507116d9e3228",
+      "bytes": 1820323
+    },
+    {
+      "path": "public/assets/menu/mamas-original-single.png",
+      "sha256": "4ED8ED540DBEE41A6ED57A5470F97ACB7F5CE1237133C2CE232167FA5A86808E",
+      "gitBlob": "d979af322cbbc473b6ca6944c9d961c8fb4eba28",
+      "bytes": 1607432
+    },
+    {
+      "path": "public/assets/menu/normalized/bacon-lovers-double.webp",
+      "sha256": "3AA27694A3D9BCBD2DA1E190767D11A11C80B00D66BC71C4B873F2758FB8D55F",
+      "gitBlob": "a10d1d20fdece5f33e5a000d162eea051f53f750",
+      "bytes": 290308
+    },
+    {
+      "path": "public/assets/menu/normalized/big-mama-fries.webp",
+      "sha256": "985AA92B59EAB89EE12DF51565E4A77A8A3477AAEE3B89F82621976E9381E94A",
+      "gitBlob": "45034f97de6f35c3d250d60136724a9c18011de0",
+      "bytes": 81970
+    },
+    {
+      "path": "public/assets/menu/normalized/big-mayo-sauce.webp",
+      "sha256": "358B15DCBE8103ADDE8EFEE6227DC62CD96EC98F81D9670C8EBC1F2522676109",
+      "gitBlob": "878c5341bf6b1d220809407ea77b3c52834ea20f",
+      "bytes": 151846
+    },
+    {
+      "path": "public/assets/menu/normalized/big-tokyo.webp",
+      "sha256": "AF4E15B32C893AF0B25CABAC1A5DD4F4107FA2614E21D5978CA68F01B7311648",
+      "gitBlob": "c472991c51ab1510631ff8b9fc5a89198df7d61f",
+      "bytes": 226144
+    },
+    {
+      "path": "public/assets/menu/normalized/classic-cheese-burger-attached-f8cbf559.webp",
+      "sha256": "2967909CE0BB519694933E9A2AF84FB08B7CF68D0E4D517F9C85BA6C1765CBF8",
+      "gitBlob": "767645dac17af80470f0cd2ade60689fd80f61e5",
+      "bytes": 519100
+    },
+    {
+      "path": "public/assets/menu/normalized/classic-cheese-burger.webp",
+      "sha256": "9D71BA99F720BFE77702D43A89A9F634B4E0B028D8D4A8E9D1A33347BDF8ED42",
+      "gitBlob": "d4e3119ee171f1854869bf46df5941cea6b5077d",
+      "bytes": 200656
+    },
+    {
+      "path": "public/assets/menu/normalized/crispy-chicken-strips.webp",
+      "sha256": "3C66593FF0B8A2AE1094DB609D3920F1E01379195E9589B4F215820C61394DFD",
+      "gitBlob": "3b41f02b1c8e6c18b701668d8b0648b3f10c2a18",
+      "bytes": 174496
+    },
+    {
+      "path": "public/assets/menu/normalized/crispy-mam.webp",
+      "sha256": "E3BFA1A63FB791C6ABF4B5883F474016C5AD0EC3136844AEAD7FEB8D0E6E380E",
+      "gitBlob": "98e8bcba498c23dc014419e72ae888a2a7befc14",
+      "bytes": 250890
+    },
+    {
+      "path": "public/assets/menu/normalized/dragon-sauce.webp",
+      "sha256": "E33635C5A5563B8B12A64C2372FA8A022F87CB4E74D39793C0C53A9BF0A41AF4",
+      "gitBlob": "89267e1a4147794cfa2e8ab86fbadce669823242",
+      "bytes": 186470
+    },
+    {
+      "path": "public/assets/menu/normalized/kids-meal-attached-cdf6f1ce.webp",
+      "sha256": "0833E6E1D6A8F956FDD00064E8CC22F0E20E3011A6546F5231930650CC3F2286",
+      "gitBlob": "3b1046ecfb663e177dac96c2600611e4596090cb",
+      "bytes": 484072
+    },
+    {
+      "path": "public/assets/menu/normalized/kids-meal.webp",
+      "sha256": "E205A16C8F9D6B2DACDE0F10FDDAD00D1A64E6AD52576110C11F85902B9285B8",
+      "gitBlob": "fccc0f114c856e9dea87df4396099e7a6fb70668",
+      "bytes": 212654
+    },
+    {
+      "path": "public/assets/menu/normalized/lava-mam-chicken.webp",
+      "sha256": "F7859A7D776028D5548A37C888921B03190DAF48CBBB5C237E3F117D3D7091A3",
+      "gitBlob": "7908645fe33c8d513d3dac69682c9d194e9036b2",
+      "bytes": 272572
+    },
+    {
+      "path": "public/assets/menu/normalized/mama-in-paris.webp",
+      "sha256": "FA3A119D7C487C810B9DF720E1E8F096A63FBB8C809CA96EDD2F9895B5E9D8B9",
+      "gitBlob": "f14178405d7ea602e16afedbe6aa1ea17385d8f6",
+      "bytes": 87896
+    },
+    {
+      "path": "public/assets/menu/normalized/mamas-original-single-attached-f798dbf8.webp",
+      "sha256": "06E871D8B07F113709AE3028EE647A3165FCA5ABDC16EED90E2AC6C32CBEF47E",
+      "gitBlob": "4bbfb33c17e720b4acfc31fa8bc6f8fb141d4a55",
+      "bytes": 556082
+    },
+    {
+      "path": "public/assets/menu/normalized/mamas-original-single.webp",
+      "sha256": "80FFAD6D572CD62CD40343A363DC0563217B82720CAFDCE0D3AE8E0BB6A6689B",
+      "gitBlob": "92ed8adc2b7839d57cd723c66486c1daeb1f489e",
+      "bytes": 1554870
+    },
+    {
+      "path": "public/assets/menu/normalized/manifest.json",
+      "sha256": "8954931D1AFFB5CA9A2042B0C2DCC052F795107474229C24E6D126C44CF608D6",
+      "gitBlob": "911d7eacc94ac47d99c41e1c8ec192c2da001f29",
+      "bytes": 23228
+    },
+    {
+      "path": "public/assets/menu/normalized/original-double-choco-cookie.webp",
+      "sha256": "54736FFED85CAB920E3CE1294EF804B98D3F7C8F1AD602809F56127242A8AF09",
+      "gitBlob": "a77f2da816eede7ba8137c3ae6daa20bfd1e5941",
+      "bytes": 193148
+    },
+    {
+      "path": "public/assets/menu/normalized/red-dragon-sauce.webp",
+      "sha256": "2DB2C063BC35319C9DA7772206A89FAF41DBE9F7F43BE29FB93C26C9FFA98156",
+      "gitBlob": "11322015ba1f8805032d602858cd4c82d774dc36",
+      "bytes": 208212
+    },
+    {
+      "path": "public/assets/menu/normalized/soft-drink.webp",
+      "sha256": "39E02C2E5C1EEAD20AF0A65AB8F56D46EF1C68CB8585043F15066CBF629A8249",
+      "gitBlob": "aa1a6bc24a9fafe34b7047353c6945477268916d",
+      "bytes": 37894
+    },
+    {
+      "path": "public/assets/menu/normalized/truffle-mayo-sauce.webp",
+      "sha256": "838B2D2C0095B4EB9346585D8D9173507CD47D6F2582AF1445E40190DF1EAACB",
+      "gitBlob": "07f0b566cae71d6137f92276e5f99e0437d76ea4",
+      "bytes": 172020
+    },
+    {
+      "path": "public/assets/menu/normalized/truffle-oh-mama-double.webp",
+      "sha256": "0D7E69B563F315BD6E1392A27BA33AEA6AF0678BE3DC255A81CB3254BDFA59D2",
+      "gitBlob": "ab8b9d2663200aa93443395ea2290b1a4d155bf3",
+      "bytes": 222658
+    },
+    {
+      "path": "public/assets/menu/normalized/truffle-parmesan-chicken.webp",
+      "sha256": "8552C5F4D8FE76163C98D70AF4802356931F1F3282EF4C9EB4B2EFD295723118",
+      "gitBlob": "f7a97cd21e28b3d2de68426b1b0606535002070a",
+      "bytes": 228880
+    },
+    {
+      "path": "public/assets/menu/normalized/truffle-parmesan-fries.webp",
+      "sha256": "45113B824B84A2D1FF8CAF51727C16433436EAA0BB5DC0F74A887D5A448968F3",
+      "gitBlob": "5a37552bdcca6b8877c31439bcf3828b6b207d00",
+      "bytes": 193970
+    },
+    {
+      "path": "public/assets/menu/original-double-choco-cookie.jpg",
+      "sha256": "3BB0DC7D0758E8024502E2EB1362E174876A31070152FF5F4C452DC32ED79E7C",
+      "gitBlob": "3aa1c804bf5dd7edf57a4adf3d8e5eb1190be20b",
+      "bytes": 238930
+    },
+    {
+      "path": "public/assets/menu/schweppes/schweppes-pink-grapefruit.png",
+      "sha256": "A842AFDE758178E659C3D2C68F6A72BFFBBB1039EDD4609A88FA1AA4A7E83BBB",
+      "gitBlob": "2949f05418093621e60af974139d6814104f143c",
+      "bytes": 1584237
+    },
+    {
+      "path": "public/assets/menu/schweppes/schweppes-soda-water.png",
+      "sha256": "DA99A5C62B1F127A3565DAABE7C1D8908053911416DBC22383C001305B68FC0B",
+      "gitBlob": "82fa4d1bc74e1308e824bc39642f438b4ea260db",
+      "bytes": 1466968
+    },
+    {
+      "path": "public/assets/menu/sprite/sprite-original.png",
+      "sha256": "5693BD98849A8A14C4B7AC72E205912C4C7B984475BE13FA6DC43987C30D654B",
+      "gitBlob": "89778676851f2a464e96763a04cb83d098a02983",
+      "bytes": 2397138
+    },
+    {
+      "path": "public/assets/menu/sprite/sprite-zero-sugar.png",
+      "sha256": "56ED85C5C4FDA67C0D9CB66B65121F645700A33971A0D06AC9DA226A7219EC8B",
+      "gitBlob": "434d575677f8f96b3717dd01a2f1ad1951239c86",
+      "bytes": 2483226
+    },
+    {
+      "path": "public/assets/menu/truffle parmesan fries.png",
+      "sha256": "047800F9616E7DA62134E38C9E4C13F33BB9C145650FD1B52EE3FCE9F9E0972C",
+      "gitBlob": "1ab8b8192af1b9494af8bfc5105c906d53b151fd",
+      "bytes": 1206245
+    },
+    {
+      "path": "public/assets/menu/truffle-oh-mama-double.png",
+      "sha256": "1100268152FE03B5D60F64E1951275ACAC89E57B88587D92C8D7F6BC6BFB7D07",
+      "gitBlob": "4f77e59bc593d0d014322da3b97f11d623ee2208",
+      "bytes": 1444088
+    },
+    {
+      "path": "public/assets/menu/truffle-parmesan-chicken.png",
+      "sha256": "F60790C916A23FB7D931C61903A92529D62091721084AEBE1BF4BD0D3627B147",
+      "gitBlob": "31b315c90eedc4be1dee434cd96713f229870d73",
+      "bytes": 1607018
+    },
+    {
+      "path": "public/assets/menu/water/water.webp",
+      "sha256": "1B0D15E34F74418D98F8C638D300A6DC0377090EEEEB6B92A2BD1E9ADD4857F3",
+      "gitBlob": "3b0ae9b899007ef059fc386eade10374f1f0465a",
+      "bytes": 94660
+    },
+    {
+      "path": "public/assets/navigation/efood-mobile-logo-480.png",
+      "sha256": "35C04E77D4EE9978B885B37C5939FE89D56C967751D2E689E108FFC42FB520AB",
+      "gitBlob": "58c1d09787f94ba70c279b615a1c5322c2690edf",
+      "bytes": 43854
+    },
+    {
+      "path": "public/assets/navigation/wolt-mobile-circle-256.png",
+      "sha256": "6ECD42BF9F7FBBF6B49997B39AE3A86C1EDE2C3F6744C8B67F0AA054AF0809F7",
+      "gitBlob": "6c04756e843d194d753332ceb7f8edb38822ba78",
+      "bytes": 56004
+    },
+    {
+      "path": "public/assets/reviews/big-mama-feast-bag-vertical.png",
+      "sha256": "812729F11771934CD629C89612CEE9D1A1993144CD27EEFEBA105FA855A8EDDC",
+      "gitBlob": "ca6eb8929c92f1c72b7f3adf37d172de4743aa49",
+      "bytes": 2260338
+    },
+    {
+      "path": "public/assets/social/facebook-cta.png",
+      "sha256": "8404EFADF6EBCF551B2E0721AE4C2E5EDBEC139059FF7D56D1E2971899A4CFFD",
+      "gitBlob": "7ac259500a003c2c52c3c7fa2f4f3c5ee03c5e8e",
+      "bytes": 170727
+    },
+    {
+      "path": "public/assets/social/instagram-cta.png",
+      "sha256": "A0C06F878E4AB82574569D3DA373EB9587DE81EC7DCC8F3E9944BA9EBD8BD993",
+      "gitBlob": "1e1b6207166ff844f7e182da4bafbeebe6a8278b",
+      "bytes": 192190
+    },
+    {
+      "path": "public/assets/social/tiktok-cta.png",
+      "sha256": "65A22F284B16743D27531677C1E4E9EA3D01BE7135C147AC25EFAE208BBECAAC",
+      "gitBlob": "09499a1713a9a9c60bc7e2039ed1a8246c6ea55f",
+      "bytes": 160055
+    },
+    {
+      "path": "public/assets/wolt-button.png",
+      "sha256": "B1A12F2491E0CB6A513EFD99360F9874481F20CAEE84AF8F8A2DE961B952A021",
+      "gitBlob": "8330857465479b8133594b5977c5af6798f6b093",
+      "bytes": 160020
+    },
+    {
+      "path": "public/robots.txt",
+      "sha256": "88B12E408F5979C6E29556852547F03C2F68D40975FF2CF6379A351B150B6C72",
+      "gitBlob": "1d97bfa8746d916597bbca6d571399d488e6b840",
+      "bytes": 68
+    },
+    {
+      "path": "public/sitemap.xml",
+      "sha256": "783EF6B3F8E96F5CF905626BBF4C696C24205004EF3EA05FADE134BDCAB9F8F9",
+      "gitBlob": "2ca1234420cbe11352f18485dd8964c6b48b4f49",
+      "bytes": 307
+    },
+    {
+      "path": "reviews-orbit.css",
+      "sha256": "AED5D3D57A8699F01A100AC844B633B3F3499A52130E02B5B8B2DF0B876E0281",
+      "gitBlob": "5af37d0d7630d360fc55e3dc40505757c400a230",
+      "bytes": 12240
+    },
+    {
+      "path": "reviews-orbit.js",
+      "sha256": "2355CEF5B3DB25195EB77C25CCDFB08B8E9BA3F7DFFE040B6AD02DDC8EE7AE50",
+      "gitBlob": "4328cc3bee52f7b953aaaf69417b0aaed6930a76",
+      "bytes": 36532
+    },
+    {
+      "path": "scripts/check-baseline-diff.sh",
+      "sha256": "0B0D8F5C34373EA2D567F2D3BA7C0084CD6AEB7086B167555C7DCBE646E677F3",
+      "gitBlob": "9b68cf08184359935d90d41ca8683f07ec0f8daa",
+      "bytes": 302
+    },
+    {
+      "path": "scripts/normalize-menu-assets.py",
+      "sha256": "1D313A1A3939370057B3C4E6F4AE44283D61454AB9C1A06667C8856ED9A70BBF",
+      "gitBlob": "06a572fa0f9bfc4fb903e2da2f33c1164afbdac9",
+      "bytes": 12419
+    },
+    {
+      "path": "scripts/preview.mjs",
+      "sha256": "8BD4A70F5D32612989CFFC7D13EDFF204D7F6575CD49ADF9754916FAC4F36C34",
+      "gitBlob": "8be4cf1460dd20da0a503be119cd0e40256023f4",
+      "bytes": 1680
+    },
+    {
+      "path": "scripts/restore-approved-baseline.sh",
+      "sha256": "A652D5C85D26FB35CBC0E2D9D31C8E274EEE4A0ABABE10C99B7977D8BCCA36ED",
+      "gitBlob": "61826b4edf5b1345cee4a58566fb169e60612ffc",
+      "bytes": 400
+    },
+    {
+      "path": "scripts/seo/_common.py",
+      "sha256": "8419AEC9E0C90D854FFB6E45DFEFB5AB732A94D17CCA4FF0803D0AF240F2D918",
+      "gitBlob": "3d775ce550c4173bec961c58d43bcd9f5c6cf7d0",
+      "bytes": 5836
+    },
+    {
+      "path": "scripts/seo/_foundation.py",
+      "sha256": "205FE1D0B56876BA2CA9E6796C446973E5FECDC40E0D697D999F5509AE5DF7FA",
+      "gitBlob": "a69dcf8ace6dcd422bd7f18ed4a6149e1002ac51",
+      "bytes": 47930
+    },
+    {
+      "path": "scripts/seo/_phase3.py",
+      "sha256": "03EFB9CB87ECADFF8F2209647E36E0A7D37E1A4A5B13AA5610760D58CB89F343",
+      "gitBlob": "bf4dfeb6afa1bf43484ad4e53653809490b2f06e",
+      "bytes": 43659
+    },
+    {
+      "path": "scripts/seo/_phase3b.py",
+      "sha256": "02B220FD5191F9B196D4C5805AD1D2604257F7E0A967245DCB509F114A0382F1",
+      "gitBlob": "2508e5b4e91619a4bfe590f8e2088cac4c42d326",
+      "bytes": 92013
+    },
+    {
+      "path": "scripts/seo/audit-website-performance-readonly.py",
+      "sha256": "A6A4E9D469FBE894BF46B6832F8D381B4AB9FD4EAC19B2FD7BD2034321B2BA4A",
+      "gitBlob": "6f53be5e05acffe0b33bd7189597e0e03d4acbcd",
+      "bytes": 132
+    },
+    {
+      "path": "scripts/seo/benchmark-phase3.py",
+      "sha256": "8ADBEFBBEAE61F89FC0402F43B560233F970AA4A0AA8AEA7FB173CAAEBEB7BE5",
+      "gitBlob": "3c8d39a8fdc1f5de2bb5ebac18f45e5649c985db",
+      "bytes": 4833
+    },
+    {
+      "path": "scripts/seo/benchmark-search-system.py",
+      "sha256": "B716FFC7B328C67DB7ECDCE4C55A888B9EB0901A8F7BC55F4339EDA5F1BC76A8",
+      "gitBlob": "1762d3db5507d6084aed4b104fc4f53bcc6f4a3a",
+      "bytes": 15173
+    },
+    {
+      "path": "scripts/seo/build-answer-preview.py",
+      "sha256": "C24B554EACA42E39DBDA268F00C83AB4361217FEEB61D570B7925365376939CB",
+      "gitBlob": "322ec8bd034a0633726a6ab18307e66a7e42ef37",
+      "bytes": 118
+    },
+    {
+      "path": "scripts/seo/build-foundation-file-manifest.py",
+      "sha256": "44743A81F0A7E09BB25D651CBE67D72C0B62BADB228D31282E0CDC89BD97896D",
+      "gitBlob": "11acc531d79d632eaea503b7baaed508b66e8737",
+      "bytes": 9056
+    },
+    {
+      "path": "scripts/seo/build-local-search-baseline.py",
+      "sha256": "4D1B1C27D51A47BB29C8A47FABF164D76014B5E25273EAFDF1F2FD815186B928",
+      "gitBlob": "b8a792efc4d4f7b36a3be274cafee3b1302f5549",
+      "bytes": 132
+    },
+    {
+      "path": "scripts/seo/build-metadata-preview.py",
+      "sha256": "76EF1ACB070CB2F4B3E5F50F77C1BAAE6363E27644E7DEAF4F4F4BB239CCC01C",
+      "gitBlob": "513beec829bb9319360e9e05a24f797c351fa5b3",
+      "bytes": 122
+    },
+    {
+      "path": "scripts/seo/build-phase3-file-manifest.py",
+      "sha256": "3E5618A910EE02A070DB371A5A153AF92C47965F03609AD4633A05DA58813235",
+      "gitBlob": "28f93059d26f0149d53913e5d8a9b043aed6c629",
+      "bytes": 5009
+    },
+    {
+      "path": "scripts/seo/build-phase3b-file-manifest.py",
+      "sha256": "B2181212FF8302330625F23C15B81514CE878E06462F4D60666E42D8EF471806",
+      "gitBlob": "16950ffc4c2f6e25a7937175f54f95223034579f",
+      "bytes": 1857
+    },
+    {
+      "path": "scripts/seo/build-robots-preview.py",
+      "sha256": "C6D931E83F6CFEF4EAED980F39527EA064ACC55CB47C792CE81FDBA920D8A28F",
+      "gitBlob": "2d0257d684f902519319e6733cd94026087a15de",
+      "bytes": 118
+    },
+    {
+      "path": "scripts/seo/build-schema-preview.py",
+      "sha256": "BF85484AEB6D6308AFD6CB35F443EC6D8216E5481F855046639C686430DCC3AA",
+      "gitBlob": "84092cae75933d443ff8036bd6afcec90e381a39",
+      "bytes": 118
+    },
+    {
+      "path": "scripts/seo/build-search-foundation.py",
+      "sha256": "6C2EADE0E03C878BC19DC023500883F4ED7BB7728552836233BE17B681680504",
+      "gitBlob": "5c8e44b10094d69ff1f04cc70cca8920784e18cc",
+      "bytes": 6833
+    },
+    {
+      "path": "scripts/seo/build-sitemap-preview.py",
+      "sha256": "C2EBEAA26BD5F2554DF548893DC007051FE75607CB70CDF8321C3FA06BD69711",
+      "gitBlob": "2fa70bb2e2df7b64dc07393698f03635705ed1da",
+      "bytes": 120
+    },
+    {
+      "path": "scripts/seo/build-website-integrity-manifest.py",
+      "sha256": "DAD14DC0403F5345225D1C867191C3F85A588084EC2D33D0B163EED01F61825C",
+      "gitBlob": "d2f2390a65ef135d38ff63d9c7d646de928f941b",
+      "bytes": 441
+    },
+    {
+      "path": "scripts/seo/compare-competitor-baseline.py",
+      "sha256": "67574435FC10A5996F261CD2BF287F3405A6C89928F1D3CDFB5926DB862CCF88",
+      "gitBlob": "6486e08732c4ef5a8b5906d530b9d1cb4dd069a1",
+      "bytes": 132
+    },
+    {
+      "path": "scripts/seo/compare-search-drift.py",
+      "sha256": "6E3BCBC1D987E139ACF89DB3DD303DC5A49F7B82D106190551D222D4E2AF65D7",
+      "gitBlob": "2301e97104a9ec754091be73c31cbb5bfdf63e14",
+      "bytes": 118
+    },
+    {
+      "path": "scripts/seo/compare-website-integrity.py",
+      "sha256": "D8D400B243446B633C52E4D57CB3CC53A422EDD3166EACCCF11C4B2FF2FCDFFA",
+      "gitBlob": "f8eb874dcdca8c79f67ee3c3d8a1650a8cf5a795",
+      "bytes": 504
+    },
+    {
+      "path": "scripts/seo/detect-placeholders-readonly.py",
+      "sha256": "BD398A61616ADA6E12E08C444ADA4AF70516D1B6B142C45FD8E92DD4CA7034ED",
+      "gitBlob": "b7ddc32ee8351923d24fe699ef4b7b1d0ec11525",
+      "bytes": 116
+    },
+    {
+      "path": "scripts/seo/extract-site-data.py",
+      "sha256": "DC5330D1B75FBD7C7B1CDD0D5B33966D2D72C537FEB1F35407B7A08F0053DF1C",
+      "gitBlob": "10b50221f4fe78bfbce8fdc9c2d6db62596203a2",
+      "bytes": 112
+    },
+    {
+      "path": "scripts/seo/generate-search-report.py",
+      "sha256": "2231912C0003D9B81B59B1955CEAF3CEF12C9B43471E43DBDB9440A7627A5D22",
+      "gitBlob": "2f01e0c78637633c49783c2bf7a0cfc914278c07",
+      "bytes": 122
+    },
+    {
+      "path": "scripts/seo/run-phase3-performance-lab.py",
+      "sha256": "9B3D4C3C34262DBDE26AA5BB8B3D5F69F0EF6B7798B08AE572E48BBB8AE6EC9E",
+      "gitBlob": "b179c997233d6c0fd415ef2e28e0f083806b5db3",
+      "bytes": 9761
+    },
+    {
+      "path": "scripts/seo/run-phase3a.py",
+      "sha256": "2F15E8FDD9769308AE13873FD513B8E49B4E10D768DC353FDADC097FC29422EE",
+      "gitBlob": "0b994afda430c04ff5c37b57cb36edf9a0d6f63d",
+      "bytes": 519
+    },
+    {
+      "path": "scripts/seo/run-phase3b.py",
+      "sha256": "1838DCBD35CC5DB2D2D3A68AB30669F18A0CE2E065FF0AD9C801B6350916882F",
+      "gitBlob": "43901b74a875f1357f062ae3be5e3186b5307177",
+      "bytes": 441
+    },
+    {
+      "path": "scripts/seo/tests/test_foundation.py",
+      "sha256": "67EE78BC53B53FCAA9DCFB870E0A5D6598F95C03F2A9EA87142AEF90DA97218C",
+      "gitBlob": "86a7e22d9c453f397a47d0663ac63c3b4867ebdc",
+      "bytes": 4109
+    },
+    {
+      "path": "scripts/seo/tests/test_phase3.py",
+      "sha256": "FA6248421935050CE80FE8CE9F09FC9B522A0A02FC89022090B6389F4094C5CE",
+      "gitBlob": "57648945a20c7c47e397f9a47783b29204637b56",
+      "bytes": 5293
+    },
+    {
+      "path": "scripts/seo/tests/test_phase3b.py",
+      "sha256": "6D798E174CAB9A2CFF2B0D0621F73775E876BE3B92BBB529EA7997EA520659BE",
+      "gitBlob": "de18b4cec0829627358efbd572156fd5185df2b0",
+      "bytes": 1826
+    },
+    {
+      "path": "scripts/seo/validate-assets.py",
+      "sha256": "29561C48C40AECF72AFAE23468227CF2D0066B08C72BA8F7A68BE76B23F627DC",
+      "gitBlob": "a17e2b7cf354a4f278fb277cdc082562b67eb6d6",
+      "bytes": 108
+    },
+    {
+      "path": "scripts/seo/validate-internal-links-readonly.py",
+      "sha256": "80AF7254BCF755A3D58BBC684C769C7F9374F1B10C039A052D63320588FF32FF",
+      "gitBlob": "7d3bed5b59b1ab8d1804a72ff35724859eb91c5f",
+      "bytes": 124
+    },
+    {
+      "path": "scripts/seo/validate-menu-consistency.py",
+      "sha256": "99622167E5C30B416758A32D6B1786D905C5AAC7A7E1AAA805F348790E26E889",
+      "gitBlob": "ec853354957820d565d73a3cb1a9e44f7a44313b",
+      "bytes": 128
+    },
+    {
+      "path": "scripts/seo/validate-nap.py",
+      "sha256": "EC16B9E9C7BFED0F288E1CE2186250D0E727D608B4638138E8B4CF8F7D6CA678",
+      "gitBlob": "9c6028bc0840dcd2876265ff0b9fe39d010fce80",
+      "bytes": 102
+    },
+    {
+      "path": "scripts/seo/validate-phase3.py",
+      "sha256": "06A0877A77FEA461B482938927429A947F7DF07F43D540AB72339BD830E3BF3C",
+      "gitBlob": "a49696e6497214251e70534ad00a37a3c85d407d",
+      "bytes": 14495
+    },
+    {
+      "path": "scripts/seo/validate-phase3b.py",
+      "sha256": "0F3436C3B08E6072510D6E34E4C6AB88506B657928FB3AF07289C3B9900E1C30",
+      "gitBlob": "dd6866ec78c98fa4ec821649d32fffa5c8312ecd",
+      "bytes": 620
+    },
+    {
+      "path": "scripts/seo/validate-schema-preview.py",
+      "sha256": "AED433D8D060B26B0BC9FA4FB58DF7D8AB8F9E58903040395522CBB89FD07D36",
+      "gitBlob": "910b8accc692dbdd05ae55e76bde4fbb2dcb20fc",
+      "bytes": 124
+    },
+    {
+      "path": "scripts/seo/validate-search-data.py",
+      "sha256": "8D20C37A9C98529B090DF7CC6BC6A60A416D1AA922DF8AB7F11DBB64D8719BF0",
+      "gitBlob": "d5926a51f8e2522333039de8a3a11aabaf3be1d8",
+      "bytes": 432
+    },
+    {
+      "path": "scripts/seo/verify-determinism.py",
+      "sha256": "FA974EE575C5EC2B1E94D97CCDAC87EDA81C7AD7E25AC44423E79510ADE88CEC",
+      "gitBlob": "4637f323b3334480375f222bd98740436f3b319f",
+      "bytes": 1988
+    },
+    {
+      "path": "scripts/seo/verify-phase3-determinism.py",
+      "sha256": "BA22A75DDE1E55236FE8E69FC7F4A5F0FC73105D5DD9F44B179F5B12CD4F6A48",
+      "gitBlob": "1318cff927ad75bc59f35f82beeb6dda0a8bd165",
+      "bytes": 2191
+    },
+    {
+      "path": "scripts/seo/verify-phase3b-determinism.py",
+      "sha256": "9FF851A4FB074B320DA4632F0C6AD26F8AF795044DED5C2A11E1DA2A4781BCFD",
+      "gitBlob": "e12f252cad45ad31909585fc009df4fa0a4d8e83",
+      "bytes": 1057
+    },
+    {
+      "path": "seo/answer-data.json",
+      "sha256": "7874AC314891A4E50EC2E71E53E4FCBDBF993FE87F89D1BD54EC518FF90950BF",
+      "gitBlob": "6bfd5a67a7a9aa5efa9c34b07e687d4b3f1886a7",
+      "bytes": 17950
+    },
+    {
+      "path": "seo/authority-plan.json",
+      "sha256": "5D9AB2FDB172898AF459DF5F045857CBCEC7AA712AA7B86AFCECCBE7434CCD01",
+      "gitBlob": "1451751fc0c4f31e81c90580d721cbb65c6fc698",
+      "bytes": 6667
+    },
+    {
+      "path": "seo/backlinks.json",
+      "sha256": "B33FC84C028CCFA8DE4F69FE2AE3F235DD80BFAF046D28025A2DEC7036BA38C0",
+      "gitBlob": "0f5aba74d5970094e7da6c24321405171d6def14",
+      "bytes": 275
+    },
+    {
+      "path": "seo/business.json",
+      "sha256": "AB8FB8AD3018C9D63DB68CE04CD253E4E69D5D3C96E502963FFA0D7F41E4CC78",
+      "gitBlob": "fafbb5d996eae93f9cfa60896a87afa6967087fc",
+      "bytes": 3724
+    },
+    {
+      "path": "seo/citations.json",
+      "sha256": "EBEFDFC06131A66249AC645DD023340F8DBDC9B683F5E7B4B35C901DC9B64A78",
+      "gitBlob": "1a5dd3d379a8596dacf9849282aac61795187ec7",
+      "bytes": 947
+    },
+    {
+      "path": "seo/competitor-baseline.json",
+      "sha256": "7E94BC83B6CF47D334F846DB59178199A49973AE238EA2C1862CE56175D3CEA1",
+      "gitBlob": "0a980a6d7a93e3acaf067e3be574ace346db62a0",
+      "bytes": 2085
+    },
+    {
+      "path": "seo/content-map.json",
+      "sha256": "EC6780FF80ABB4E487978139DF1CE989AEF3EE54230A4DE4A247B2CF5B61D617",
+      "gitBlob": "9867219e34c561e2dfd158b82b3e85657aa489f1",
+      "bytes": 2203
+    },
+    {
+      "path": "seo/crawler-policy.json",
+      "sha256": "F43717921F0C9F9DCEB9234E6225C089BDAB6BBD6BE454ECE586C592597933AA",
+      "gitBlob": "5ea0a293b0607358f046dbc85bb30eb63a543210",
+      "bytes": 2566
+    },
+    {
+      "path": "seo/data-provenance.json",
+      "sha256": "06023451C183DA9988F8160EF2DF74F63ED7C0C85965EC48B29D3402DC6B8CA1",
+      "gitBlob": "de868a78ca868cef2aab05fe913aa388f6181659",
+      "bytes": 2177
+    },
+    {
+      "path": "seo/entities.json",
+      "sha256": "41BA5FB550AC3F66369445AB61EF70580540DBB668462AE5FCD981F18CDE12AD",
+      "gitBlob": "4eb387ce28d6654c54f1bd03204e16f4e8460395",
+      "bytes": 2595
+    },
+    {
+      "path": "seo/entity-graph.json",
+      "sha256": "ABAA0FB35DE5D219AFA13F5E2A23AAF574DC4FD178FC7261891BD5F3D1FCBB1B",
+      "gitBlob": "dcdb15881d434114ac0cd42987c2ee6811315d09",
+      "bytes": 2590
+    },
+    {
+      "path": "seo/image-data.json",
+      "sha256": "59DB308EF994594735152A5A6A2ACFD5F120B0D4988313BF247E33FB43E050B4",
+      "gitBlob": "dc15f1742155138162e7f8e01bf3f93fd583e8a1",
+      "bytes": 27038
+    },
+    {
+      "path": "seo/intent-map.json",
+      "sha256": "AB890B71B55E415C12EB328AC303F60AF8FC7972B2181D1A51F8401EC27274B9",
+      "gitBlob": "0aac60c4f598c24ce33f4572e062b5f8568bf16a",
+      "bytes": 3288
+    },
+    {
+      "path": "seo/keyword-clusters.json",
+      "sha256": "B2DE257B73CB33F93D5D313AF54E50954AF923B7103E21E9284278D8032F26C4",
+      "gitBlob": "4c0362fba4ee11537b163b408656d87176413862",
+      "bytes": 3192
+    },
+    {
+      "path": "seo/local-pack-baseline.json",
+      "sha256": "68967BE5745617CADFEC5AD423D8CA89E67A6CB1615FA7D64FDF17CEBD0303BD",
+      "gitBlob": "12c2de697626f57debe9aa940a7285385bb57fd0",
+      "bytes": 3398
+    },
+    {
+      "path": "seo/local-search-source.json",
+      "sha256": "BCE8A0EDD4325E4434650C68FAE85E1D65FFBB6740CCA183162F49AF51D50A26",
+      "gitBlob": "1256e50fa58889223d863c17003eaed4ac1059c6",
+      "bytes": 2617
+    },
+    {
+      "path": "seo/locations.json",
+      "sha256": "A4CB9EC72946A0525212A1DFB0A35520BC0A61C9117981E7B0DDC16BED81FACB",
+      "gitBlob": "a20563ec5bc91c36dad81d0cf311076adb05d70e",
+      "bytes": 681
+    },
+    {
+      "path": "seo/measurement-plan.json",
+      "sha256": "1D7F25137E78763472A11BA3501D6DB115959F845CD1D1DDEC405E57F73B5B0D",
+      "gitBlob": "9988649aa98b90c6a2cf725c1434e460f7a2504b",
+      "bytes": 4144
+    },
+    {
+      "path": "seo/menu.json",
+      "sha256": "2D10A634363F223B78678AF223B3ABF517B22058B872480E5FFF8354996195DB",
+      "gitBlob": "33dea415fb1419d871310b0a330820ec98737008",
+      "bytes": 7779
+    },
+    {
+      "path": "seo/platform-coverage.json",
+      "sha256": "70D47B900FABD4358B7FDB69BE2BE3CC9E607162EC247600641D7DD35273735A",
+      "gitBlob": "b8572dd526151891119ff38a980977054cb0a1af",
+      "bytes": 16642
+    },
+    {
+      "path": "seo/production-decisions.json",
+      "sha256": "55558E83CB6F58BC5B7400DD3AA4D190A181EE21E72F300757B9D658BB925F58",
+      "gitBlob": "29f1685ba7844295e37e80b392f6dd5ce9e583fd",
+      "bytes": 1571
+    },
+    {
+      "path": "seo/production-truth.json",
+      "sha256": "F45EF99F14FF001FA9B71F77C5D9E5C493F793445D5178E02B3E4DFAD33E8611",
+      "gitBlob": "eef1976cb01a8e431b98457467fb99abaec03323",
+      "bytes": 22032
+    },
+    {
+      "path": "seo/query-universe.json",
+      "sha256": "85FA085A3FEE8886B76DC1B27024F2EB7BCE0EE0DF1D0079D9348CD2FEC32357",
+      "gitBlob": "43eeebe83e35a0258b450c0251d17b029e20cd30",
+      "bytes": 27557
+    },
+    {
+      "path": "seo/review-operations.json",
+      "sha256": "51419C85AFFF6767B0B2D70731AC23FB97B10A3A4AB62F6195F707CEFA63C59D",
+      "gitBlob": "fed380ded3c5bdab90444ec77364d04560920176",
+      "bytes": 1173
+    },
+    {
+      "path": "seo/schema-policy.json",
+      "sha256": "AFD882FE4799313A8C71D1F8B6F5B0D738808B851FFAA37D286335D730DB73EB",
+      "gitBlob": "40cab888716ede1d270fbe8d284868bcceb58df0",
+      "bytes": 1883
+    },
+    {
+      "path": "seo/url-policy.json",
+      "sha256": "A7A73E1DDB2F6B22AEB9987C35C9979741DA5D0057CFA66F8D70146CE58E2536",
+      "gitBlob": "cff41821b2bb1ff59241736f9330bf56a8f01470",
+      "bytes": 1386
+    },
+    {
+      "path": "src/app/cookie-policy/page.tsx",
+      "sha256": "9CD4F37AD09D1109A55618E9CADE1518AE1DBDF9554869177237B02F0F784E4A",
+      "gitBlob": "e0a33f55dc5314719b79d66b93e03efa59d37144",
+      "bytes": 1318
+    },
+    {
+      "path": "src/app/globals.css",
+      "sha256": "8DD5AD211B05A45DA7B96D23F2E4788D890D5C50DC00C256A5F94CBEE273E597",
+      "gitBlob": "536856cdd2f97da714cfcfc0462e1196d1b35fdc",
+      "bytes": 5284
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "sha256": "26A696375C4BAE25F3D2654E2091656A2FF4296D3F186C85490D93BD08FDB41B",
+      "gitBlob": "7944ba2d27d2168014da440969e5f6130d514b70",
+      "bytes": 3333
+    },
+    {
+      "path": "src/app/page.tsx",
+      "sha256": "6E2812FF6849A1AC280FEB4A671280C2E6151D1810CD8B1265695B85D75E6E7A",
+      "gitBlob": "45dcbbf2a2995c15b146ddead2df79d37c4f2487",
+      "bytes": 334
+    },
+    {
+      "path": "src/app/privacy-policy/page.tsx",
+      "sha256": "DA4C6260D4C17AECCCCA926AEA8E4954D1C96A0E133541D0413C0A2B61F625EC",
+      "gitBlob": "b05158eb52ff6bc0dd2adc3f569682c1610b5842",
+      "bytes": 1282
+    },
+    {
+      "path": "src/components/LegacyPageMarkup.tsx",
+      "sha256": "CAB05F69BAEE1BF64969E7F60681AA5B7CA34BF7AB7EFF1A5C7530891F8948F8",
+      "gitBlob": "8119496ee00b931baee7b3c115979e3d175bb45a",
+      "bytes": 177
+    },
+    {
+      "path": "src/components/consent/ConsentManager.tsx",
+      "sha256": "C46452BA96722401FEF64C03F018222E91687817491F09333F80717132A6646F",
+      "gitBlob": "9351d88551533effe0083290d801c565b86ae96c",
+      "bytes": 12297
+    },
+    {
+      "path": "src/components/legal/LegalPage.tsx",
+      "sha256": "CE346AEBDAE81B477A429353409288928B65516694CFF0B554BC7BE572FB3796",
+      "gitBlob": "05e5c6db8e23ef6f7990ae2af7a08fbf3b06c6ee",
+      "bytes": 980
+    },
+    {
+      "path": "src/components/runtime/LegacyRuntime.tsx",
+      "sha256": "6D8D68FFA7350F77BD0EE19D2F41634B346127D3F28C0E9E2AFD9C3191E15AD6",
+      "gitBlob": "bf07cb50d338265110300eb3f4432b3e5bc722cd",
+      "bytes": 1438
+    },
+    {
+      "path": "src/components/sections/Hero.tsx",
+      "sha256": "409A104A5933430AE044BFAFA3D3D2A666FD5B4201DBCB8CA1E0FB9CFD4562E5",
+      "gitBlob": "7ba53a746fd0f13980e003a6dde6df02a08359ab",
+      "bytes": 36634
+    },
+    {
+      "path": "src/components/sections/hero/KineticBrandmark.tsx",
+      "sha256": "416AB262642F57F05737EFBF61C789DDCBB97FA2236C8698460E7340990367A2",
+      "gitBlob": "8f385435823cd5757910090d7566c445aa30c922",
+      "bytes": 1679
+    },
+    {
+      "path": "src/lib/legacy-markup.ts",
+      "sha256": "6D43A1C21C82C266FFB9BDE1752E78C70DF2A4A0208349BBFBB8E7CBC8AC51A0",
+      "gitBlob": "eadde2bff01d1b4a8eddd12df83a5c2d4eedbcb3",
+      "bytes": 737
+    },
+    {
+      "path": "styles.css",
+      "sha256": "B169579EF4778DDDDC817BDF2C445099975AC7C3E129598D5937F034141D56CC",
+      "gitBlob": "e0275e8065f7c1907685331bccc344b0f69840b9",
+      "bytes": 196110
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "1684BC6D75029CCE7621A4EFAF128C5EB85F1FA374F22F881EE573C4F08C0430",
+      "gitBlob": "398519dabb1e9835f7fe903286338a2a34d356c9",
+      "bytes": 801
+    }
+  ],
+  "snapshotOnlyChanges": [
+    "README.md replaced with accurate build and deployment preparation documentation",
+    ".gitignore extended for local leftovers",
+    ".github/workflows/deploy.yml excluded to prevent automatic Pages publication"
+  ],
+  "excluded": [
+    ".git/",
+    "node_modules/",
+    ".next/",
+    "out/",
+    "out.stale-*/",
+    ".production-preview-*/",
+    ".env and secret files",
+    "logs and caches",
+    ".agents/",
+    ".claude/",
+    "reports/",
+    "test-results/",
+    "local backups and QA artifacts"
+  ],
+  "validation": {
+    "productionBuild": "passed Next.js 16.3.3 static export",
+    "typecheck": "passed",
+    "eslint": "passed",
+    "nodeSyntax": "app.js and reviews-orbit.js passed",
+    "secretPatternScan": "no credential-pattern hits in selected text files",
+    "browserRuntimeAndResponsiveQA": "not executed",
+    "originalPostSnapshotHashRecheck": "blocked by disconnected PC"
+  },
+  "notes": [
+    "App.js matches existing remote byte-for-byte; all selected binary assets match remote Git blob hashes.",
+    "Local index.html adds hero desktop logo and Saturday 14:00-01:00 compared with remote; styles.css includes desktop logo rules.",
+    "Manifest hashes describe original files before README/.gitignore packaging edits.",
+    "Original local source, remotes and branches were not edited by this task.",
+    "No deployment, DNS change or custom domain binding was performed."
+  ]
+}
