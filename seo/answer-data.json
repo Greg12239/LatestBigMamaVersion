@@ -58,12 +58,12 @@
     },
     {
       "canonicalQuestion": "What are the opening hours?",
-      "conciseAnswer": "Posted regular hours are Monday-Friday 17:00-01:00, Saturday 15:00-02:00, and Sunday 14:00-01:00.",
+      "conciseAnswer": "Posted regular hours are Monday-Friday 17:00-01:00, Saturday 14:00-01:00, and Sunday 14:00-01:00.",
       "contradictionStatus": "NONE",
       "entityReferences": [
         "business:big-mama"
       ],
-      "expandedAnswer": "Posted regular hours are Monday-Friday 17:00-01:00, Saturday 15:00-02:00, and Sunday 14:00-01:00.",
+      "expandedAnswer": "Posted regular hours are Monday-Friday 17:00-01:00, Saturday 14:00-01:00, and Sunday 14:00-01:00.",
       "factualDependencies": [
         "opening_hours"
       ],

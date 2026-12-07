@@ -36,7 +36,7 @@
     "openingHours": {
       "value": [
         {"days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "17:00", "closes": "01:00"},
-        {"days": ["Saturday"], "opens": "15:00", "closes": "02:00"},
+        {"days": ["Saturday"], "opens": "14:00", "closes": "01:00"},
         {"days": ["Sunday"], "opens": "14:00", "closes": "01:00"}
       ],
       "timeZone": "Europe/Athens",

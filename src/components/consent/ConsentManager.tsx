@@ -17,6 +17,8 @@ declare global {
   }
 }
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const storageKey = "big-mama-consent-v1";
 const consentChangeEvent = "big-mama-consent-change";
 const defaultPreferences: ConsentPreferences = { analytics: false, marketing: false, version: 1 };
@@ -255,7 +257,7 @@ export function ConsentManager() {
             <h2>Cookies, your choice.</h2>
             <p>
               We use essential technologies to run this site. Optional analytics and marketing cookies stay off unless you choose otherwise. Read our{" "}
-              <a href="/cookie-policy">Cookie Policy</a> and <a href="/privacy-policy">Privacy Policy</a>.
+              <a href={`${basePath}/cookie-policy`}>Cookie Policy</a> and <a href={`${basePath}/privacy-policy`}>Privacy Policy</a>.
             </p>
           </div>
           <div className="cookie-consent__actions">
@@ -310,7 +312,7 @@ export function ConsentManager() {
             <button className="cookie-consent__button cookie-consent__button--secondary" type="button" onClick={() => save(defaultPreferences)}>Reject all</button>
             <button className="cookie-consent__button" type="button" onClick={() => save(draft)}>Save choices</button>
           </div>
-          <p className="cookie-settings__legal"><a href="/cookie-policy">Cookie Policy</a> <a href="/privacy-policy">Privacy Policy</a></p>
+          <p className="cookie-settings__legal"><a href={`${basePath}/cookie-policy`}>Cookie Policy</a> <a href={`${basePath}/privacy-policy`}>Privacy Policy</a></p>
         </form>
       </dialog>
     </>
