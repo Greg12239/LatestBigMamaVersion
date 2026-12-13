@@ -1,7 +1,31 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = { title: "Cookie Policy | Big Mama" };
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const logoPath = `${basePath}/assets/logo/big-mama-logo-transparent.png`;
+const pageTitle = "Cookie Policy | Big Mama";
+const pageDescription =
+  "Πολιτική cookies του ιστότοπου Big Mama Burgers n' Fries: απαραίτητη τοπική αποθήκευση, προαιρετικές κατηγορίες και πώς αλλάζετε ή ανακαλείτε την επιλογή σας.";
+
+export const metadata: Metadata = {
+  title: pageTitle,
+  description: pageDescription,
+  alternates: { canonical: "/cookie-policy/" },
+  openGraph: {
+    title: pageTitle,
+    description: pageDescription,
+    url: "/cookie-policy/",
+    siteName: "Big Mama",
+    type: "website",
+    images: [{ url: logoPath, alt: "Big Mama" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageTitle,
+    description: pageDescription,
+    images: [logoPath],
+  },
+};
 
 export default function CookiePolicyPage() {
   return <LegalPage title="Cookie Policy">

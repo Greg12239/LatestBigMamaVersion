@@ -1,7 +1,31 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal/LegalPage";
 
-export const metadata: Metadata = { title: "Privacy Policy | Big Mama" };
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const logoPath = `${basePath}/assets/logo/big-mama-logo-transparent.png`;
+const pageTitle = "Privacy Policy | Big Mama";
+const pageDescription =
+  "Πολιτική απορρήτου του ιστότοπου Big Mama Burgers n' Fries: ποια δεδομένα επεξεργάζεται, οι επιλογές σας για τα cookies και η επικοινωνία για θέματα απορρήτου.";
+
+export const metadata: Metadata = {
+  title: pageTitle,
+  description: pageDescription,
+  alternates: { canonical: "/privacy-policy/" },
+  openGraph: {
+    title: pageTitle,
+    description: pageDescription,
+    url: "/privacy-policy/",
+    siteName: "Big Mama",
+    type: "website",
+    images: [{ url: logoPath, alt: "Big Mama" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pageTitle,
+    description: pageDescription,
+    images: [logoPath],
+  },
+};
 
 export default function PrivacyPolicyPage() {
   return <LegalPage title="Privacy Policy">

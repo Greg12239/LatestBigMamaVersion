@@ -5,17 +5,19 @@ import "./globals.css";
 
 const siteOrigin = "https://www.bigmama.gr";
 const siteName = "Big Mama";
-const siteDescription = "Big Mama Burgers n' Fries premium animated landing page.";
+const siteTitle = "Big Mama Burgers n' Fries | Smash Burgers στη Νέα Φιλαδέλφεια";
+const siteDescription =
+  "Smash burgers, crispy chicken και πατάτες στη Λεωφ. Δεκελείας 114, Νέα Φιλαδέλφεια. Δες το μενού και το ωράριο και παράγγειλε online μέσω Wolt ή efood.";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const logoPath = `${basePath}/assets/logo/big-mama-logo-transparent.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin),
-  title: "Big Mama | Burgers n' Fries",
+  title: siteTitle,
   description: siteDescription,
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Big Mama | Burgers n' Fries",
+    title: siteTitle,
     description: siteDescription,
     url: "/",
     siteName,
@@ -24,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Big Mama | Burgers n' Fries",
+    title: siteTitle,
     description: siteDescription,
     images: [logoPath],
   },
